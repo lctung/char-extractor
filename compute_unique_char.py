@@ -1,9 +1,9 @@
 # please paste absolute path
 # manuscript_path = r'C:\CTL\AI\font_extract\char-extractor\manuscript.txt'
-handwriting_path = r"C:\CTL\AI\fontdiffuser-finetune\0_written_newline.txt" 
-moe_file_path = r"C:\CTL\AI\fontdiffuser-finetune\1_MOE4808_newline.txt"
-big5_file_path = r"C:\CTL\AI\fontdiffuser-finetune\2_big5_newline.txt"
-notosans_file_path = r"C:\CTL\AI\fontdiffuser-finetune\3_notosanschar_newline.txt"
+handwriting_path = r"./0_written_newline.txt" 
+moe_file_path = r"./1_MOE4808_newline.txt"
+big5_file_path = r"./2_big5_newline.txt"
+notosans_file_path = r"./3_notosans_newline.txt"
 
 with open(handwriting_path, "r", encoding="utf-8") as file:
     text = file.read()
