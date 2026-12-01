@@ -18,8 +18,8 @@ def extract_unicode_from_ttf(ttf_path):
         return []
 
 if __name__ == "__main__":
-    ttf_file = "NotoSansTC-ExtraLight.ttf"  # 這裡換成你的 TTF 檔案路徑
-    output_file = "3_notosanschar_newline.txt"
+    ttf_file = "AoyagiKouzanT.ttf"  # 這裡換成你的 TTF 檔案路徑
+    output_file = "AoyagiKouzanT_newline.txt"
 
     unicode_chars = extract_unicode_from_ttf(ttf_file)
     
