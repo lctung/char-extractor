@@ -13,3 +13,10 @@ ttf_to_char.py：將字體包中的字元內容提取出來，用 .txt 存取
 set_manuscript.py：輸出 .txt 之間不同字元個數，並輸出聯集字元用 .txt 存取
 
 extract_chinese_char.py：讀取 .txt，抓出中文字元
+--------
+## 相關資源
+https://www.cns11643.gov.tw/
+
+https://data.gov.tw/dataset/5961
+
+https://data.cns11643.gov.tw/opendata/MapingTables.zip
